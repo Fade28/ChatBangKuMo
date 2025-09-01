@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="ChatbangKuMo - Jasa Kurir dan UMKM Bone. Melayani pengantaran roti premium, galon isi ulang, dan kepiting segar dengan pelayanan terbaik.">
+    <meta name="keywords"
+        content="jasa kurir bone, umkm bone, roti premium, galon isi ulang, kepiting segar, pengantaran cepat">
+    <meta name="author" content="ChatbangKuMo">
+    <meta property="og:title" content="ChatbangKuMo - Jasa Kurir & UMKM Bone">
+    <meta property="og:description"
+        content="Melayani pengantaran roti premium, galon isi ulang, dan kepiting segar di Bone dengan pelayanan ramah dan terpercaya">
+    <meta property="og:type" content="website">
+    <title>ChatbangKuMo - Jasa Kurir & UMKM Bone</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link rel="icon" type="image/x-icon" href="images/favicon.ico">
+</head>
+
+<body>
+    <!-- Loading Screen -->
+    <div id="loading-screen">
+        <div class="loader">
+            <div class="delivery-icon">
+                <i class="fas fa-motorcycle"></i>
+            </div>
+            <p>Sedang mempersiapkan layanan...</p>
+        </div>
+    </div>
+
+    <header>
+        <div class="container">
+            <div class="logo">
+                <div class="logo-with-photo">
+                    <div class="logo-photo">
+                        <img src="images/logo.png" alt="ChatbangKuMo Logo" />
+                    </div>
+                    <h1>ChatbangKuMo</h1>
+                </div>
+            </div>
+            <nav id="nav-menu">
+                <a href="#home">Beranda</a>
+                <a href="#about">Tentang Saya</a>
+                <a href="#services">Layanan</a>
+                <a href="#contact">Kontak</a>
+            </nav>
+            <div class="header-icons">
+                <i class="fas fa-shopping-cart"></i>
+                <i class="fas fa-phone"></i>
+                <i class="fas fa-envelope"></i>
+                <div class="mobile-menu-toggle" onclick="toggleMobileMenu()">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section class="hero" id="home">
+        <div class="container">
+            <div class="hero-content">
+                <h2>Selamat Datang di ChatbangKuMo</h2>
+                <p>Jasa Kurir Terpercaya untuk UMKM di Bone - Melayani dengan Ikhlas dan Penuh Keramahan</p>
+                <a href="#services" class="btn btn-primary">Lihat Layanan</a>
+                <a href="https://wa.me/6282394324204?text=Halo%20ChatbangKuMo,%20saya%20tertarik%20dengan%20layanan%20kurir%20Anda"
+                    class="btn btn-secondary" target="_blank">Pesan Sekarang</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="about" id="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2>LET'S INTRODUCE ABOUT MYSELF</h2>
+                    <p>Assalamu'alaikum, saya adalah seorang anak petani dari Luwu yang telah lama tinggal di Bone
+                        karena bersekolah SMA di sini. Setelah menempuh pendidikan selama tiga tahun dan sempat
+                        melanjutkan kuliah namun terpaksa berhenti karena faktor ekonomi, saya memutuskan untuk berjuang
+                        kembali di kampung halaman yaitu di Luwu, tepatnya di Desa Cimpu.</p>
+
+                    <p>Setelah sekian lama berjuang di kampung, akhirnya memutuskan untuk kembali ke Bone karena faktor
+                        rindu dengan Tana Ogi dan ingin memanfaatkan peluang yang ada di kota Bone tercinta ini.
+                        Perjalanan hidup mengajarkan saya untuk tidak mudah menyerah dan selalu berusaha memberikan yang
+                        terbaik untuk keluarga dan masyarakat.</p>
+
+                    <p>Memulai karir di dunia perkuriran bukanlah pilihan yang mudah, namun dengan tekad yang kuat dan
+                        doa yang tak pernah putus, saya yakin Allah akan melancarkan segala urusan. Kini, ChatbangKuMo
+                        hadir untuk melayani masyarakat Bone dengan sepenuh hati dan memberikan pelayanan terbaik bagi
+                        semua pelanggan.</p>
+
+                    <div class="cta-buttons">
+                        <a href="#services" class="btn btn-outline">Lihat Layanan</a>
+                        <a href="https://wa.me/6282394324204?text=Halo%20ChatbangKuMo,%20saya%20tertarik%20dengan%20layanan%20kurir%20Anda"
+                            target="_blank" class="btn btn-primary chat-wa-btn">
+                            <i class="fab fa-whatsapp"></i> Pesan Sekarang
+                        </a>
+                    </div>
+                </div>
+                <div class="about-photo">
+                    <div class="photo-container">
+                        <img src="images/foto.png" alt="ChatbangKuMo Owner" class="owner-main-photo" />
+                        <div class="photo-frame"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="features" id="features">
+        <div class="container">
+            <h2>Mengapa Memilih Kami?</h2>
+            <div class="feature-grid">
+                <div class="feature-item">
+                    <i class="fas fa-heart"></i>
+                    <h3>Pelayanan Ikhlas</h3>
+                    <p>Kami melayani dengan ikhlas dan penuh keramahan untuk kepuasan pelanggan.</p>
+                </div>
+                <div class="feature-item">
+                    <i class="fas fa-shipping-fast"></i>
+                    <h3>Pengantaran Cepat</h3>
+                    <p>Pengantaran cepat dan tepat waktu ke seluruh wilayah Bone.</p>
+                </div>
+                <div class="feature-item">
+                    <i class="fas fa-handshake"></i>
+                    <h3>Mendukung UMKM</h3>
+                    <p>Fokus membantu UMKM lokal untuk sama-sama berkembang dan maju.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="stats">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-item">
+                    <i class="fas fa-smile"></i>
+                    <h3 class="stat-number" data-target="50">100</h3>
+                    <p>Pelanggan Puas</p>
+                </div>
+                <div class="stat-item">
+                    <i class="fas fa-truck"></i>
+                    <h3 class="stat-number" data-target="200">100</h3>
+                    <p>Pengantaran Sukses</p>
+                </div>
+                <div class="stat-item">
+                    <i class="fas fa-clock"></i>
+                    <h3 class="stat-number" data-target="24">24</h3>
+                    <p>Jam Pelayanan</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="services" id="services">
+        <div class="container">
+            <h2>Layanan Kami</h2>
+            <p style="text-align: center; margin-bottom: 50px; font-size: 1.1rem;">Kami fokus untuk membantu UMKM lain
+                untuk sama-sama berkembang. Untuk itu kami menawarkan jasa utama yaitu:</p>
+            <div class="services-grid">
+                <div class="service-card">
+                    <i class="fas fa-bread-slice"></i>
+                    <h3>Roti Premium dari Raars.idn</h3>
+                    <p>Berbagai macam pilihan rasa roti premium berkualitas tinggi dengan cita rasa yang lezat dan
+                        bergizi.</p>
+                    <div class="service-features">
+                        <span>✅ Berbagai Pilihan Rasa</span>
+                        <span>✅ Kualitas Premium</span>
+                        <span>✅ Harga Terjangkau</span>
+                    </div>
+                </div>
+                <div class="service-card">
+                    <i class="fas fa-tint"></i>
+                    <h3>Galon Isi Ulang Berkualitas</h3>
+                    <p>Air berkualitas yang bisa kami buktikan dengan alat dan sampel. Pengantaran cepat dan ramah ke
+                        rumah Anda.</p>
+                    <div class="service-features">
+                        <span>✅ Air Berkualitas Terjamin</span>
+                        <span>✅ Pengantaran Cepat</span>
+                        <span>✅ Pelayanan Ramah</span>
+                    </div>
+                </div>
+                <div class="service-card">
+                    <i class="fas fa-fish"></i>
+                    <h3>Kepiting Bukkang Maddama Pallime</h3>
+                    <p>Kepiting segar dengan konsep 3M: Marasa (Enak), Massipa (Bersih), na Malunra (Segar).</p>
+                    <div class="service-features">
+                        <span>✅ Kepiting Segar</span>
+                        <span>✅ Kualitas 3M</span>
+                        <span>✅ Harga Bersahabat</span>
+                    </div>
+                </div>
+            </div>
+            <div style="text-align: center; margin-top: 40px; padding: 30px; background: #f8f9fa; border-radius: 15px;">
+                <h3 style="color: #2c3e50; margin-bottom: 15px;">Layanan Tambahan</h3>
+                <p style="color: #666; line-height: 1.6;">Kami tidak hanya fokus ke pengantaran produk di atas saja.
+                    Kami ingin bisa bermanfaat bagi sesama manusia. Sekiranya ada yang bisa kami bantu dan InsyaAllah
+                    kami bisa membantunya, kami akan siap melayani dengan ikhlas dan penuh keramahan (tentunya dengan
+                    bayaran yang disepakati kedua belah pihak).</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="contact" id="contact">
+        <div class="container">
+            <h2>Hubungi Kami</h2>
+            <p style="text-align: center; margin-bottom: 50px; font-size: 1.1rem;">Jika berkenan bisa pesan melalui link
+                di bawah atau scan QR code yang ada di pamflet.</p>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h4>Lokasi Pelayanan</h4>
+                            <p>Bone, Sulawesi Selatan<br>Area jangkauan seluruh Bone</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h4>Telepon</h4>
+                            <p>Hubungi via WhatsApp<br>Pelayanan 24 jam</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-link"></i>
+                        <div>
+                            <h4>Link Pemesanan</h4>
+                            <p><a href="https://wa.me/6282394324204?text=Halo%20ChatbangKuMo,%20saya%20tertarik%20dengan%20layanan%20kurir%20Anda"
+                                    target="_blank"
+                                    style="color: #3498db; text-decoration: none;">wa.me/6282394324204</a></p>
+                        </div>
+                    </div>
+                    <div class="order-button" style="margin-top: 30px;">
+                        <a href="https://wa.me/6282394324204?text=Halo%20ChatbangKuMo,%20saya%20tertarik%20dengan%20layanan%20kurir%20Anda"
+                            target="_blank" class="btn btn-primary"
+                            style="width: 100%; text-align: center; display: block; padding: 15px;">
+                            <i class="fab fa-whatsapp"></i> Pesan via WhatsApp
+                        </a>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <h3 style="margin-bottom: 20px; color: #2c3e50;">Lokasi Kami</h3>
+                    <div class="map-container">
+                        <iframe
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d63512.39730949722!2d120.25396965761719!3d-4.540000100000006!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2dbe2c8e1f8b7a9d%3A0x5a0b8f5e6c7d8e9f!2sWatampone%2C%20Bone%20Regency%2C%20South%20Sulawesi!5e0!3m2!1sen!2sid!4v1704067200000!5m2!1sen!2sid"
+                            width="100%" height="350"
+                            style="border:0; border-radius: 10px; box-shadow: 0 4px 15px rgba(0,0,0,0.1);"
+                            allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+                        </iframe>
+                    </div>
+                    <div
+                        style="margin-top: 20px; text-align: center; padding: 15px; background: #f8f9fa; border-radius: 10px;">
+                        <p style="margin: 0; color: #666; font-size: 0.9rem;">
+                            <i class="fas fa-map-marker-alt" style="color: #3498db; margin-right: 8px;"></i>
+                            Area Layanan: Seluruh Kabupaten Bone, Sulawesi Selatan
+                        </p>
+                    </div>
+                </div>
+            </div>
+            <div
+                style="text-align: center; margin-top: 40px; padding: 20px; background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); border-radius: 15px; color: white;">
+                <h3 style="margin-bottom: 15px;">Doa & Harapan</h3>
+                <p style="font-style: italic; line-height: 1.6;">"Semoga Allah meridhoi usaha kita dan melancarkan
+                    segala urusan. Terima kasih atas segala respon nya, sappo!" 🤲😇</p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>ChatbangKuMo</h3>
+                    <p>Jasa kurir terpercaya yang melayani dengan ikhlas untuk mendukung perkembangan UMKM di Bone.
+                        Bersama kita berkembang!</p>
+                    <div class="social-links">
+                        <a href="https://wa.me/6282394324204?text=Halo%20ChatbangKuMo,%20saya%20tertarik%20dengan%20layanan%20kurir%20Anda"
+                            target="_blank"><i class="fab fa-whatsapp"></i></a>
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-telegram"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Menu</h4>
+                    <ul>
+                        <li><a href="#home">Beranda</a></li>
+                        <li><a href="#about">Tentang Saya</a></li>
+                        <li><a href="#services">Layanan</a></li>
+                        <li><a href="#contact">Kontak</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Layanan Utama</h4>
+                    <ul>
+                        <li><a href="#">Roti Premium Raars.idn</a></li>
+                        <li><a href="#">Galon Isi Ulang</a></li>
+                        <li><a href="#">Kepiting Segar</a></li>
+                        <li><a href="https://wa.me/6282394324204?text=Halo%20ChatbangKuMo,%20saya%20tertarik%20dengan%20layanan%20kurir%20Anda"
+                                target="_blank">Pesan Sekarang</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>Fade28&copy; 2025 ChatbangKuMo. Semua hak dilindungi. Melayani dengan ikhlas untuk kemajuan UMKM
+                    Bone.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
